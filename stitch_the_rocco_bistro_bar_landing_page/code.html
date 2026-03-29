@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Rocco Bistro &amp; Bar | Sangrur's Premium Lounge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400;1,6..72,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-variant": "#353534",
+                        "on-background": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "surface": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "secondary": "#c7c6c6",
+                        "on-primary-fixed": "#241a00",
+                        "on-tertiary": "#303030",
+                        "on-primary": "#3c2f00",
+                        "tertiary": "#d0cdcd",
+                        "on-tertiary-container": "#454545",
+                        "surface-container-lowest": "#0e0e0e",
+                        "inverse-primary": "#735c00",
+                        "outline-variant": "#4d4635",
+                        "on-surface-variant": "#d0c5af",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-primary-container": "#554300",
+                        "inverse-surface": "#e5e2e1",
+                        "primary": "#f2ca50",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary": "#303031",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-secondary-container": "#b6b5b5",
+                        "surface-tint": "#e9c349",
+                        "on-secondary-fixed-variant": "#464747",
+                        "primary-container": "#d4af37",
+                        "surface-dim": "#131313",
+                        "secondary-fixed": "#e4e2e2",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-container": "#201f1f",
+                        "outline": "#99907c",
+                        "on-primary-fixed-variant": "#574500",
+                        "surface-container-highest": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#464747",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "primary-fixed": "#ffe088",
+                        "surface-bright": "#3a3939",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "background": "#131313",
+                        "tertiary-container": "#b4b2b2"
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .stone-grain {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+        .newsreader-italic { font-family: 'Newsreader'; font-style: italic; }
+        .tracking-premium { letter-spacing: -0.02em; }
+    </style>
+</head>
+<body class="selection:bg-primary/30">
+<div class="fixed inset-0 stone-grain z-[60]"></div>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-xl shadow-2xl shadow-black/20 px-8 py-4 flex justify-between items-center max-w-screen-2xl mx-auto left-1/2 -translate-x-1/2">
+<div class="text-2xl font-serif italic text-yellow-600 dark:text-yellow-500">The Rocco Bistro &amp; Bar</div>
+<div class="hidden md:flex items-center gap-10 font-sans Inter tracking-tight">
+<a class="text-yellow-500 dark:text-yellow-400 font-semibold border-b border-yellow-500/30 pb-1" href="#">Home</a>
+<a class="text-stone-400 dark:text-stone-500 hover:text-yellow-500 transition-colors" href="#menu">Menu</a>
+<a class="text-stone-400 dark:text-stone-500 hover:text-yellow-500 transition-colors" href="#experience">Experience</a>
+<a class="text-stone-400 dark:text-stone-500 hover:text-yellow-500 transition-colors" href="#gallery">Gallery</a>
+<a class="text-stone-400 dark:text-stone-500 hover:text-yellow-500 transition-colors" href="#reservations">Reservations</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-md font-medium tracking-tight active:scale-95 transition-all duration-200 shadow-lg shadow-primary/10">
+            Book a Table
+        </button>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-black/50 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Moody dark bar interior with glowing amber backlighting, rows of premium spirits, and elegant glassware reflecting soft warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6jwVj4Yr4SPbIdSo4Bk9lMDNyTOdG8QFc5_vx7RTDNDrj8cfg7T11PJHAk_Zcsd7D-UbEXvP9FEWRuJ6ixzg6GkTkmcigGcUMUdIAb_P9ehwn0WCRwl-EMG1RtPoYCOUVxfLVuy9nMH2JxSBXE0M8gLLPPlRtTNOHddzcJQmiZb3pHpHCWeKWpRLACllpzxtWE12z-WVp7MzsmsQu0ak_xgQpbuTD-x2NZaZm6DIMfixRAeH4hrYjgt6cJfCV-btlaEkA42iPuTw"/>
+<div class="relative z-20 text-center max-w-4xl px-6">
+<span class="block text-primary uppercase tracking-[0.3em] text-xs mb-6 font-medium">Sangrur's Premier Destination</span>
+<h1 class="text-6xl md:text-8xl font-headline text-on-background mb-8 leading-[1.1] tracking-premium">
+                    Where the night <br/>
+<span class="newsreader-italic text-primary-container">comes alive.</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 rounded-md text-lg font-medium shadow-xl hover:shadow-primary/20 transition-all">
+                        Reserve Your Seat
+                    </button>
+<button class="text-on-background border border-outline-variant/30 backdrop-blur-md px-10 py-4 rounded-md text-lg font-medium hover:bg-white/5 transition-all">
+                        View Menu
+                    </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce opacity-40">
+<span class="material-symbols-outlined text-on-background text-3xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- About Section: The Ambiance -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<div class="absolute -top-6 -left-6 w-full h-full bg-surface-container-low -z-10"></div>
+<img class="w-full aspect-[4/5] object-cover rounded-sm shadow-2xl" data-alt="Rustic modern outdoor stone path lined with soft warm lanterns leading to a cozy wood-paneled bistro cabin at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO0NRJzUmSC_qb_HTnVfL_6CYjebYeiNhhUlpAvPyAgMIqCgVrEN5rKcNUQi6IfWqYh6D5UQk9lYVY0F6M81-Hvly7p44KN5Edf0CHKW9hpqT8prxEURY-AvvyqyYAleZZoNmLjtK4B5otAdzwAIzk-iaVIq8rbr077dEdWi42u0WgkFLB985VuZSlq9dFY5FYOzw6PH4BLviILph8Ggit_bjA6cLoVaCitu1n-a9W0sVo-igy09UiFMk0JbrPsyGulYYr_F1RvDo"/>
+</div>
+<div>
+<h2 class="text-sm uppercase tracking-[0.4em] text-primary-container mb-6 font-semibold">The Setting</h2>
+<h3 class="text-5xl font-headline mb-8 leading-tight">Rustic Charm Meets <br/><span class="newsreader-italic">Modern Elegance.</span></h3>
+<p class="text-secondary text-lg leading-relaxed mb-10 tracking-premium">
+                            Step away from the city's pulse into a curated sanctuary. From our weathered stone paths illuminated by amber lanterns to the intimate, dark wood cabins, every corner of The Rocco is designed for connection.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container text-2xl">cabin</span>
+<div>
+<h4 class="font-medium text-on-background">Private Cabins</h4>
+<p class="text-sm text-on-surface-variant">Intimate spaces for meaningful conversations and celebrations.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container text-2xl">forest</span>
+<div>
+<h4 class="font-medium text-on-background">Outdoor Garden</h4>
+<p class="text-sm text-on-surface-variant">Experience the serene Sangrur nights under a canopy of stars.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="py-32 bg-surface-container-low" id="menu">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-24">
+<h2 class="text-sm uppercase tracking-[0.4em] text-primary-container mb-4 font-semibold">A Culinary Journey</h2>
+<h3 class="text-6xl font-headline">The Curated Menu</h3>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Starters -->
+<div class="bg-surface p-10 rounded-sm shadow-sm hover:shadow-xl transition-shadow border-t-2 border-primary-container/20">
+<h4 class="text-2xl font-headline text-primary-container mb-10 flex items-center justify-between">
+                            Starters
+                            <span class="material-symbols-outlined text-xl opacity-40">restaurant</span>
+</h4>
+<div class="space-y-10">
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Truffle Arancini</h5>
+<span class="text-sm font-body text-on-surface-variant">₹450</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Wild mushroom risotto balls, mozzarella core, truffle aioli.</p>
+</div>
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Charred Octopus</h5>
+<span class="text-sm font-body text-on-surface-variant">₹680</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Smoked paprika, chorizo crumbs, saffron potato emulsion.</p>
+</div>
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Burrata Bloom</h5>
+<span class="text-sm font-body text-on-surface-variant">₹520</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Heirloom tomatoes, basil oil, balsamic pearls, toasted sourdough.</p>
+</div>
+</div>
+</div>
+<!-- Mains -->
+<div class="bg-surface p-10 rounded-sm shadow-sm hover:shadow-xl transition-shadow border-t-2 border-primary-container/20">
+<h4 class="text-2xl font-headline text-primary-container mb-10 flex items-center justify-between">
+                            Mains
+                            <span class="material-symbols-outlined text-xl opacity-40">dinner_dining</span>
+</h4>
+<div class="space-y-10">
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Black Angus Fillet</h5>
+<span class="text-sm font-body text-on-surface-variant">₹1,450</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">250g Prime beef, bone marrow butter, roasted root vegetables.</p>
+</div>
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Saffron Risotto</h5>
+<span class="text-sm font-body text-on-surface-variant">₹890</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Carnaroli rice, jumbo prawns, asparagus, parmesan crisp.</p>
+</div>
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Herb-Crusted Salmon</h5>
+<span class="text-sm font-body text-on-surface-variant">₹1,150</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Atlantic salmon, lemon-dill foam, butter-poached leeks.</p>
+</div>
+</div>
+</div>
+<!-- Cocktails -->
+<div class="bg-surface p-10 rounded-sm shadow-sm hover:shadow-xl transition-shadow border-t-2 border-primary-container/20">
+<h4 class="text-2xl font-headline text-primary-container mb-10 flex items-center justify-between">
+                            Cocktails
+                            <span class="material-symbols-outlined text-xl opacity-40">local_bar</span>
+</h4>
+<div class="space-y-10">
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">The Rocco Gold</h5>
+<span class="text-sm font-body text-on-surface-variant">₹750</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Bourbon, honey-ginger reduction, lemon, edible gold leaf.</p>
+</div>
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Midnight Mist</h5>
+<span class="text-sm font-body text-on-surface-variant">₹690</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Blackberry infused gin, violette, dry ice smoke effect.</p>
+</div>
+<div class="group cursor-default">
+<div class="flex justify-between items-baseline mb-2">
+<h5 class="text-lg font-medium text-on-background group-hover:text-primary transition-colors">Spiced Negroni</h5>
+<span class="text-sm font-body text-on-surface-variant">₹720</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Star anise gin, campari, sweet vermouth, orange peel.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-32 bg-surface" id="experience">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="text-center group">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary-container text-3xl">music_note</span>
+</div>
+<h4 class="text-2xl font-headline mb-4">Live Music</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Curated jazz and acoustic sets that elevate the soul every Friday and Saturday.</p>
+</div>
+<div class="text-center group">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary-container text-3xl">deck</span>
+</div>
+<h4 class="text-2xl font-headline mb-4">Rooftop Seating</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Breathtaking views of the Sangrur skyline with premium comfort and climate control.</p>
+</div>
+<div class="text-center group">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary-container text-3xl">liquor</span>
+</div>
+<h4 class="text-2xl font-headline mb-4">Craft Cocktails</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Our mixologists treat every glass as a canvas for flavor and visual artistry.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-32 bg-surface-container-low overflow-hidden" id="gallery">
+<div class="max-w-[1400px] mx-auto px-8">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-sm uppercase tracking-[0.4em] text-primary-container mb-4 font-semibold">Insta-Vibe</h2>
+<h3 class="text-6xl font-headline">Captured Moments</h3>
+</div>
+<a class="text-primary hover:text-white transition-colors flex items-center gap-2 mb-2" href="#">
+                        Follow @theroccobistro <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-4 gap-4 space-y-4">
+<img class="w-full rounded-sm hover:scale-[1.02] transition-transform duration-500" data-alt="Close-up of a vibrant purple cocktail with a decorative flower garnish on a dark reflective surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPrUFZmaMI1Z3ccwIdJOdDAnoS6p_lEmxxCNux4jM4kSCowOilhMjT8VWTFEA6xP8qHWwfXBHOZRsMxTc0QXZw_IPL1wH-Td_kKJDKy3zzJ0dhV7fPGzQ1eN5gRZAwIrsGoKOE9OZ-9_Ezv3sniBZhpSYuHge4pg3x3Gf9zOvhZQYr_sa-DK0twMWg2JgtH0pReSiVB8yzfYNm_GeYmD4afFWKlZsKsDkrxYBCGaYEfzKxmryqEEzvyadFpK6aLUs0PXzbQ2FsxZU"/>
+<img class="w-full rounded-sm hover:scale-[1.02] transition-transform duration-500" data-alt="A group of stylish young professionals clinking cocktail glasses in a dimly lit, high-end lounge setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg_AdFVihBSDXagdN8ptbc67O3pCgsEvSufih__T_4ClOXb8DQ4Lxyz4Y7HOM5bTWVe33qEP_MWzYLgCajpTSXKbU_lPdbJy79CWdSTKAuybhx3OnADr5dAZFKQbLCIkMEykM36j8UYA25-2szc1FjyWmJmsYTMnnTDRO3RGmVBP4CV2MStVF1ucZ_wlr7pHAP0EAxm7SQSvefn6A6R92dI0n3GNpxZLCDw8HM60qva_qbxug0Ojz40Ui72BHCDhg1F_uxqSz5QAk"/>
+<img class="w-full rounded-sm hover:scale-[1.02] transition-transform duration-500" data-alt="Artistically plated grilled salmon with microgreens and colorful sauce swirls on a dark ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1XV9Nfu-Vxz0TOsmConJTp2W_Qh3HsEa7YhpOB8rmql7iPZVFkt-4NZWa4UhgN2jUZs4Ejqn74DXACefUOa--ygPc8QOY4629fWssOXQxrwal2l2sxBLLGQ2AnshqWTeVGkV-AnekUCdpzGwYHEmv3D2xPXKXiV6LlIkhOAJV4oC9VO00GO_r-03vB9EITi2pwftq7YjMhTEmXJHPAoqMt5QYMkLBR8gvmVhHQEdbXJM6AyZBBRPLAx9aYJSFoaXtsRRuBXOciwQ"/>
+<img class="w-full rounded-sm hover:scale-[1.02] transition-transform duration-500" data-alt="A vintage silver microphone on a stage with soft golden bokeh lights in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4hbpHF553BeBMjFdLBBbPLFpfF0X6b3tY8yIsCYU3AQQ57hVDgHJzlA1OuXlb9bvatlEblQCVBx69o126zvialMKGNxYXme99ccvMG61CpeS3dnIbZ9HipqxjEJZNBYZBDoRjKOVVQuUGwBm_LVnq2yZEXZbqG_UbPDg9SJs8-cQDoAW9OpRtAHEzGWK4LihL-6lr-FPE1FLALEt8HIlFvoEVX736vyO4nM4sI1oPcd0Etspw-eDQ2n5AibmcyvahasGUxtr58OQ"/>
+<img class="w-full rounded-sm hover:scale-[1.02] transition-transform duration-500" data-alt="High-angle view of an elegant bistro table with candles, wine glasses, and artisan bread in a cozy dark corner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvsJhymcBhbLSe1r0JYQ_Bmvg58tjfrCM5nYdtHT3_gARDlJqrq-2FRzpqcIwPtDjfhJd-T9BYj0GlNF3aGR_jXgxvxnA_V40YQDsAzW18ZIShgmlFz1Q8e1EfQKpMhBtNPrR72fni9N_m18Clb3dyxWWcN2_U9cLAnffLFy44_Y8PkjJsjDncR16YQG6t3qMaEVhwmLPO-YSGBlnVVKh-XrQ-sfj-oi17L-3DU7q6Ckeb8P5qo-YST2IStXHWmhbPGf-cFIbmP1k"/>
+<img class="w-full rounded-sm hover:scale-[1.02] transition-transform duration-500" data-alt="Macro shot of golden champagne bubbles rising in a crystal flute against a dark, moody background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYDcJy-gSO0qwb6j5rmWuZlWbJ_Ooib5lfUAHWLdLfkNU_fwkp3LvR_DaqBcQ9EFFE9e9hYmTnw1haGO7MW-ZLh_dxGpWb7gEZqeeCKOwFXkCQby8SN4erPnpk0Ejkry6Bko-OuWjKulLoJkuO2WvQJVoAY340gmH0Uu-f-YV7Lfj7CV_EB7JD_ib_tYN1LOdT4QpdtRRNqJfbDWw4mCbZfk_2umRqR5HIFO2FTobUhcWQ3g_ywoy89rmRPz3xKW2AHL97aT3XLSU"/>
+</div>
+</div>
+</section>
+<!-- Reservations Section -->
+<section class="py-32 bg-surface" id="reservations">
+<div class="max-w-5xl mx-auto px-8">
+<div class="bg-surface-container-low p-12 md:p-20 rounded-sm shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/5 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+<div class="relative z-10 text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-headline mb-6">Secure Your Table</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">We recommend booking 48 hours in advance for weekend evenings. For larger groups, please call us directly.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
+<div class="space-y-2">
+<label class="text-xs uppercase tracking-widest text-primary-container font-semibold">Full Name</label>
+<input class="w-full bg-surface-container-highest border-b border-outline-variant/30 text-on-background px-0 py-3 focus:outline-none focus:border-primary transition-colors placeholder:text-stone-600" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs uppercase tracking-widest text-primary-container font-semibold">Phone Number</label>
+<input class="w-full bg-surface-container-highest border-b border-outline-variant/30 text-on-background px-0 py-3 focus:outline-none focus:border-primary transition-colors placeholder:text-stone-600" placeholder="+91 00000 00000" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs uppercase tracking-widest text-primary-container font-semibold">Date</label>
+<input class="w-full bg-surface-container-highest border-b border-outline-variant/30 text-on-background px-0 py-3 focus:outline-none focus:border-primary transition-colors" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs uppercase tracking-widest text-primary-container font-semibold">Guests</label>
+<select class="w-full bg-surface-container-highest border-b border-outline-variant/30 text-on-background px-0 py-3 focus:outline-none focus:border-primary transition-colors appearance-none">
+<option>2 Persons</option>
+<option>4 Persons</option>
+<option>6+ Persons</option>
+</select>
+</div>
+<div class="md:col-span-2 pt-10">
+<button class="w-full bg-primary-container text-on-primary-container py-5 rounded-md font-bold text-lg tracking-widest uppercase hover:bg-primary transition-colors shadow-lg shadow-primary/10" type="submit">
+                                Confirm Reservation
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-950 w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto text-center md:text-left">
+<div class="space-y-6">
+<div class="text-xl font-serif text-yellow-600">The Rocco Bistro &amp; Bar</div>
+<p class="text-stone-400 font-sans Inter tracking-tighter text-sm max-w-xs mx-auto md:mx-0">Sangrur's most refined dining and cocktail experience. Excellence in every pour, artistry in every plate.</p>
+<div class="flex gap-4 justify-center md:justify-start">
+<span class="material-symbols-outlined text-stone-500 hover:text-yellow-500 cursor-pointer transition-colors">public</span>
+<span class="material-symbols-outlined text-stone-500 hover:text-yellow-500 cursor-pointer transition-colors">share</span>
+<span class="material-symbols-outlined text-stone-500 hover:text-yellow-500 cursor-pointer transition-colors">alternate_email</span>
+</div>
+</div>
+<div class="space-y-4">
+<span class="uppercase tracking-widest text-xs text-yellow-600 font-semibold block mb-2">Visit Us</span>
+<p class="text-stone-400 text-sm font-sans tracking-tighter">Address: 123 Bistro Way, Sangrur</p>
+<p class="text-stone-400 text-sm font-sans tracking-tighter">Phone: (555) 762-2600</p>
+<p class="text-stone-400 text-sm font-sans tracking-tighter">Hours: 5PM - 11PM Daily</p>
+</div>
+<div class="space-y-4">
+<span class="uppercase tracking-widest text-xs text-yellow-600 font-semibold block mb-2">Newsletter</span>
+<p class="text-stone-400 text-sm font-sans tracking-tighter mb-4">Join our list for exclusive event invites.</p>
+<div class="flex">
+<input class="bg-neutral-900 border-none text-xs w-full px-4 py-3 focus:ring-1 focus:ring-yellow-500/50" placeholder="Email Address" type="email"/>
+<button class="bg-stone-800 text-yellow-600 px-4 py-3 hover:bg-stone-700 transition-colors">
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-white/5 text-center">
+<p class="text-[10px] uppercase tracking-[0.3em] text-stone-600">© 2024 The Rocco Bistro &amp; Bar. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

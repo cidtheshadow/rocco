@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rocco Bistro & Bar | Sangrur's Premium Lounge</title>
+    <meta name="description" content="Experience Sangrur's most refined dining and cocktail destination. The Rocco Bistro & Bar offers a curated culinary journey under the stars.">
+    
+    <!-- Design System -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stone-grain"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">The Rocco Bistro & Bar</a>
+        
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#experience">Experience</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+        
+        <button class="nav-btn" onclick="scrollToSection('reservations')">Book a Table</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/images/hero.png" alt="Luxurious Bar Interior">
+        </div>
+        
+        <div class="hero-content">
+            <span class="hero-label">Sangrur's Premier Destination</span>
+            <h1>Where the night <br><span class="newsreader-italic text-primary">comes alive.</span></h1>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="scrollToSection('reservations')">Reserve Your Seat</button>
+                <button class="btn-outline" onclick="scrollToSection('menu')">View Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-img">
+            <img src="assets/images/about.png" alt="Path to The Rocco Bistro">
+        </div>
+        <div class="about-content">
+            <span class="section-label">The Setting</span>
+            <h2>Rustic Charm Meets <br><span class="newsreader-italic">Modern Elegance.</span></h2>
+            <p class="about-text">
+                Step away from the city's pulse into a curated sanctuary. From our weathered stone paths illuminated by amber lanterns to the intimate, dark wood cabins, every corner of The Rocco is designed for connection.
+            </p>
+            
+            <div class="features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <span class="material-symbols-outlined">cabin</span>
+                    </div>
+                    <div>
+                        <h4>Private Cabins</h4>
+                        <p class="menu-item-desc">Intimate spaces for meaningful conversations and celebrations.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <span class="material-symbols-outlined">forest</span>
+                    </div>
+                    <div>
+                        <h4>Outdoor Garden</h4>
+                        <p class="menu-item-desc">Experience the serene Sangrur nights under a canopy of stars.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="section-head">
+            <span class="section-label">A Culinary Journey</span>
+            <h3 class="section-title">The Curated Menu</h3>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Starters -->
+            <div class="menu-card">
+                <h4>Starters <span class="material-symbols-outlined">restaurant</span></h4>
+                <div class="menu-items">
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Truffle Arancini</h5>
+                            <span class="menu-item-price">₹450</span>
+                        </div>
+                        <p class="menu-item-desc">Wild mushroom risotto balls, mozzarella core, truffle aioli.</p>
+                    </div>
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Charred Octopus</h5>
+                            <span class="menu-item-price">₹680</span>
+                        </div>
+                        <p class="menu-item-desc">Smoked paprika, chorizo crumbs, saffron potato emulsion.</p>
+                    </div>
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Burrata Bloom</h5>
+                            <span class="menu-item-price">₹520</span>
+                        </div>
+                        <p class="menu-item-desc">Heirloom tomatoes, basil oil, balsamic pearls, sourdough.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mains -->
+            <div class="menu-card">
+                <h4>Mains <span class="material-symbols-outlined">dinner_dining</span></h4>
+                <div class="menu-items">
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Black Angus Fillet</h5>
+                            <span class="menu-item-price">₹1,450</span>
+                        </div>
+                        <p class="menu-item-desc">250g Prime beef, bone marrow butter, roasted root vegetables.</p>
+                    </div>
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Saffron Risotto</h5>
+                            <span class="menu-item-price">₹890</span>
+                        </div>
+                        <p class="menu-item-desc">Carnaroli rice, jumbo prawns, asparagus, parmesan crisp.</p>
+                    </div>
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Herb-Crusted Salmon</h5>
+                            <span class="menu-item-price">₹1,150</span>
+                        </div>
+                        <p class="menu-item-desc">Atlantic salmon, lemon-dill foam, butter-poached leeks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cocktails -->
+            <div class="menu-card">
+                <h4>Cocktails <span class="material-symbols-outlined">local_bar</span></h4>
+                <div class="menu-items">
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>The Rocco Gold</h5>
+                            <span class="menu-item-price">₹750</span>
+                        </div>
+                        <p class="menu-item-desc">Bourbon, honey-ginger reduction, lemon, edible gold leaf.</p>
+                    </div>
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Midnight Mist</h5>
+                            <span class="menu-item-price">₹690</span>
+                        </div>
+                        <p class="menu-item-desc">Blackberry gin, violette, dry ice smoke effect.</p>
+                    </div>
+                    <div class="menu-item-row">
+                        <div class="menu-item-header">
+                            <h5>Spiced Negroni</h5>
+                            <span class="menu-item-price">₹720</span>
+                        </div>
+                        <p class="menu-item-desc">Star anise gin, campari, sweet vermouth, orange peel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="section-head">
+            <span class="section-label">Insta-Vibe</span>
+            <h3 class="section-title">Captured Moments</h3>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/images/cocktail.png" alt="Premium Cocktail">
+                <div class="overlay"><span class="material-symbols-outlined">photo_camera</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/salmon.png" alt="Gourmet Dish">
+                <div class="overlay"><span class="material-symbols-outlined">restaurant</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/jazz.png" alt="Live Music">
+                <div class="overlay"><span class="material-symbols-outlined">music_note</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/bistro.png" alt="Bistro Ambience">
+                <div class="overlay"><span class="material-symbols-outlined">deck</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="reservation">
+        <div class="reserve-container">
+            <div class="section-head">
+                <h3 class="section-title">Secure Your Table</h3>
+                <p class="menu-item-desc" style="max-width: 500px; margin: 1rem auto;">We recommend booking 48 hours in advance for weekend evenings.</p>
+            </div>
+            
+            <form class="reserve-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="+91 00000 00000">
+                </div>
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select>
+                        <option>2 Persons</option>
+                        <option>4 Persons</option>
+                        <option>6+ Persons</option>
+                    </select>
+                </div>
+                <div class="form-full">
+                    <button type="submit" class="btn-primary" style="width: 100%;">Confirm Reservation</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>The Rocco</h2>
+                <p>Sangrur's most refined dining and cocktail experience. Excellence in every pour, artistry in every plate.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Visit Us</h4>
+                <p class="menu-item-desc">123 Bistro Way, Sangrur</p>
+                <p class="menu-item-desc">P: (555) 762-2600</p>
+                <p class="menu-item-desc">5PM - 11PM Daily</p>
+            </div>
+            <div class="footer-links">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#experience">The Experience</a></li>
+                    <li><a href="#reservations">Reservations</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2024 The Rocco Bistro & Bar. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>
